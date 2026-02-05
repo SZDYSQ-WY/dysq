@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="旅行中的偶遇 - 个人作品集网站">
+    <meta name="theme-color" content="#F8F5F0">
+    <title>旅行中的偶遇 - 个人作品集</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <style>
+        .article-detail {
+            padding-top: calc(var(--header-height) + var(--space-3xl));
+            padding-bottom: var(--space-4xl);
+            min-height: 100vh;
+        }
+        
+        .article-detail-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 var(--space-xl);
+        }
+        
+        .article-back {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-sm);
+            margin-bottom: var(--space-2xl);
+            color: var(--color-text-secondary);
+            font-family: var(--font-sans);
+            font-size: 0.875rem;
+            transition: color var(--transition-fast);
+        }
+        
+        .article-back:hover {
+            color: var(--color-text-primary);
+        }
+        
+        .article-back-icon {
+            transition: transform var(--transition-base);
+        }
+        
+        .article-back:hover .article-back-icon {
+            transform: translateX(-4px);
+        }
+        
+        .article-detail-header {
+            margin-bottom: var(--space-3xl);
+        }
+        
+        .article-detail-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--color-text-primary);
+            margin-bottom: var(--space-md);
+        }
+        
+        .article-detail-meta {
+            font-family: var(--font-sans);
+            font-size: 0.875rem;
+            color: var(--color-text-tertiary);
+            letter-spacing: 0.05em;
+        }
+        
+        .article-detail-content {
+            font-family: var(--font-serif);
+            font-size: 1.125rem;
+            line-height: 1.9;
+            color: var(--color-text-primary);
+        }
+        
+        .article-detail-content p {
+            margin-bottom: var(--space-lg);
+        }
+        
+        .article-detail-content p:last-child {
+            margin-bottom: 0;
+        }
+        
+        .article-detail-content h2 {
+            font-family: var(--font-serif);
+            font-size: 1.75rem;
+            font-weight: 600;
+            margin-top: var(--space-3xl);
+            margin-bottom: var(--space-lg);
+            color: var(--color-text-primary);
+        }
+        
+        .article-detail-content h3 {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: var(--space-2xl);
+            margin-bottom: var(--space-md);
+            color: var(--color-text-primary);
+        }
+        
+        .article-detail-content blockquote {
+            border-left: 3px solid var(--color-accent);
+            padding-left: var(--space-lg);
+            margin: var(--space-xl) 0;
+            font-style: italic;
+            color: var(--color-text-secondary);
+        }
+    </style>
+</head>
+<body>
+    <div class="page-loader" role="presentation" aria-hidden="true">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+        </div>
+    </div>
+
+    <header class="header" role="banner">
+        <nav class="nav" role="navigation" aria-label="主导航">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo" aria-label="返回首页">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                    </svg>
+                </a>
+                <button class="nav-toggle" aria-label="切换导航菜单" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="nav-toggle-line"></span>
+                    <span class="nav-toggle-line"></span>
+                    <span class="nav-toggle-line"></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu" role="menubar">
+                    <li class="nav-item" role="none">
+                        <a href="index.html#home" class="nav-link" role="menuitem">HOME</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="index.html#photo" class="nav-link" role="menuitem">PHOTO</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="index.html#writing" class="nav-link active" role="menuitem" aria-current="page">WRITING</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="index.html#resume" class="nav-link" role="menuitem">RESUME</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main" role="main">
+        <article class="article-detail">
+            <div class="article-detail-container">
+                <a href="index.html#writing" class="article-back" aria-label="返回文章列表">
+                    <svg class="article-back-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                    <span>返回文章列表</span>
+                </a>
+                
+                <header class="article-detail-header">
+                    <h1 class="article-detail-title">提示词背后的灵魂</h1>
+                    <div class="article-detail-meta">2026年1月</div>
+                </header>
+                
+                <div class="article-detail-content">
+                    <p>在 2026 年，写出一篇流畅的文章或生成一张精美的海报已经不再是难事。只要你会敲击键盘，输入“提示词”（Prompt），AI 就能在数秒内交付令人惊叹的成果。然而，一个根本性的问题浮出水面：当生成变得廉价，什么才是创作中最昂贵的资产？</p>
+                    
+                    <p>答案或许就在那些提示词背后，那个未曾被算法完全数字化的“灵魂”。</p>
+                    
+                    <h2>从“结果导向”回归“体验导向”</h2>
+                    
+                    <p>过去，我们评价创作者是看产出的成品。但在生成式 AI 时代，产出的边际成本趋近于零。这迫使我们重新定义创作的价值。创作的意义不再仅仅在于那个最终的 `.jpg` 或 `.docx` 文件，而在于创作者在构思过程中经历的挣扎、感悟与审美抉择。</p>
+                    
+                    <p>AI 可以模仿莫奈的画风，但它无法理解莫奈在鲁昂大教堂前观察光影流逝时的那种焦灼与狂喜。提示词只是一个引信，真正点燃艺术之火的，是创作者基于真实生命的生命体验。</p>
+                    
+                    <h2>审美是最后的护城河</h2>
+                    
+                    <p>在算法喂养下成长的下一代，可能会面临“审美同质化”的危机。当所有人都使用最优化的提示词，产出的作品会呈现出一种精致的平庸。此时，深刻的个人审美、独特的视角以及对复杂情感的细腻捕捉，成为了创作者最后的护城河。</p>
+                    
+                    <blockquote>
+                        "算法可以预测流行，但唯有灵魂能定义经典。"
+                    </blockquote>
+                    
+                    <p>我们需要思考的是：如何利用 AI 扩展表达的边界，而不是被 AI 的统计概率逻辑所收编？一个好的提示词，不应只是命令，而应是一次深刻的自我挖掘。它反映了你读过的书、走过的路、爱过的人，以及你对这个世界独特的偏见与热爱。</p>
+                    
+                    <h2>效率归于机器，意义归于人类</h2>
+                    
+                    <p>2026 年的创作范式是：AI 负责处理繁琐的细节、素材的堆砌和效率的提升；而人类则负责赋予作品“灵魂”——即那种能够引起跨越时空共鸣的“意义感”。</p>
+                    
+                    <p>我们不再是手艺人，而是导演、是策展人、是思想的牧羊人。我们与 AI 协作，是为了从琐碎中解放出来，去攀登那些只有人类灵魂才能到达的精神高地。</p>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-content">
+                <p class="footer-copyright">&copy; 2026 Portfolio. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://xhslink.com/m/2nEiH8CNh4v" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="访问我的小红书主页">
+                        <img src="assets/ed35834fb3f786fc699d92ad95c632e5.jpg" alt="小红书" class="social-icon">
+                    </a>
+                    <a href="https://github.com/SZDYSQ-WY/dysq" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="访问我的 GitHub 主页">
+                        <svg class="social-icon github-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

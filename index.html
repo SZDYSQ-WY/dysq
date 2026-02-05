@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="个人作品集网站 - 摄影、写作与创意">
+    <meta name="theme-color" content="#F8F5F0">
+    <title>个人作品集</title>
+    
+    <!-- 预连接字体服务 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- 思源宋体 + 无衬线字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- 页面加载动画遮罩 -->
+    <div class="page-loader" role="presentation" aria-hidden="true">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- 导航栏 -->
+    <header class="header" role="banner">
+        <nav class="nav" role="navigation" aria-label="主导航">
+            <div class="nav-container">
+                <a href="#home" class="nav-logo" aria-label="返回首页">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                    </svg>
+                </a>
+                <button class="nav-toggle" aria-label="切换导航菜单" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="nav-toggle-line"></span>
+                    <span class="nav-toggle-line"></span>
+                    <span class="nav-toggle-line"></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu" role="menubar">
+                    <li class="nav-item" role="none">
+                        <a href="#home" class="nav-link active" role="menuitem" aria-current="page">HOME</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#photo" class="nav-link" role="menuitem">PHOTO</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#writing" class="nav-link" role="menuitem">WRITING</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="#resume" class="nav-link" role="menuitem">RESUME</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main" role="main">
+        <!-- 首页/英雄区 -->
+        <section id="home" class="section hero-section" aria-labelledby="hero-title">
+            <div class="hero-background" aria-hidden="true">
+                <div class="hero-gradient"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 id="hero-title" class="hero-title">
+                        <span class="hero-title-line">探索</span>
+                        <span class="hero-title-line">创造</span>
+                        <span class="hero-title-line">记录</span>
+                    </h1>
+                    <p class="hero-subtitle">用镜头捕捉瞬间，用文字记录思考</p>
+                    <div class="hero-cta">
+                        <a href="#photo" class="btn btn-primary">
+                            <span>浏览作品</span>
+                            <svg class="btn-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="hero-shape hero-shape-1"></div>
+                    <div class="hero-shape hero-shape-2"></div>
+                    <div class="hero-shape hero-shape-3"></div>
+                </div>
+            </div>
+            <div class="scroll-indicator" aria-hidden="true">
+                <span class="scroll-text">向下滚动</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- 摄影作品区 -->
+        <section id="photo" class="section photo-section" aria-labelledby="photo-title">
+            <div class="section-container">
+                <header class="section-header">
+                    <span class="section-tag">PHOTO</span>
+                    <h2 id="photo-title" class="section-title">摄影作品</h2>
+                    <p class="section-desc">用光影讲述故事，在快门声中定格永恒</p>
+                </header>
+                
+                <div class="photo-gallery" role="list" aria-label="摄影作品集">
+                    <!-- 作品 1 -->
+                    <figure class="photo-item" role="listitem">
+                        <div class="photo-wrapper">
+                            <img src="assets/4ffaa4a15a73de1f894cc4a6054bd75a.jpg" 
+                                 alt="山间晨雾：清晨的山脉被薄雾笼罩" 
+                                 loading="lazy"
+                                 decoding="async"
+                                 class="photo-img">
+                            <div class="photo-overlay" aria-hidden="true">
+                                <div class="photo-info">
+                                    <h3 class="photo-title">甜美呈彩</h3>
+                                    <p class="photo-category">童趣斑斓</p>
+                                </div>
+                            </div>
+                        </div>
+                    </figure>
+
+                    <!-- 作品 2 -->
+                    <figure class="photo-item" role="listitem">
+                        <div class="photo-wrapper">
+                            <img src="assets\bb49739d4005e034a93604d1ee9a6381.jpg" 
+                                 alt="古都街巷：日本京都的传统街道" 
+                                 loading="lazy"
+                                 decoding="async"
+                                 class="photo-img">
+                            <div class="photo-overlay" aria-hidden="true">
+                                <div class="photo-info">
+                                    <h3 class="photo-title">童趣满盈</h3>
+                                    <p class="photo-category">喜乐常伴</p>
+                                </div>
+                            </div>
+                        </div>
+                    </figure>
+
+                    <!-- 作品 3 -->
+                    <figure class="photo-item" role="listitem">
+                        <div class="photo-wrapper">
+                            <img src="assets\ecf338e6287a47a01e6e781149faaa36.jpg" 
+                                 alt="毛绒玩具熊：穿着浅黄色灯芯绒连体裤的棕色泰迪熊" 
+                                 loading="lazy"
+                                 decoding="async"
+                                 class="photo-img">
+                            <div class="photo-overlay" aria-hidden="true">
+                                <div class="photo-info">
+                                    <h3 class="photo-title">童趣时光</h3>
+                                    <p class="photo-category">静物摄影</p>
+                                </div>
+                            </div>
+                        </div>
+                    </figure>
+
+                    <!-- 作品 4 -->
+                    <figure class="photo-item" role="listitem">
+                        <div class="photo-wrapper">
+                            <img src="assets\6425ee5275238702a441e98896e949b3.jpg" 
+                                 alt="粉色郁金香：生机勃勃的郁金香花盆，粉红色花朵在深绿色叶片中绽放" 
+                                 loading="lazy"
+                                 decoding="async"
+                                 class="photo-img">
+                            <div class="photo-overlay" aria-hidden="true">
+                                <div class="photo-info">
+                                    <h3 class="photo-title">春日郁金香</h3>
+                                    <p class="photo-category">花卉摄影</p>
+                                </div>
+                            </div>
+                        </div>
+                    </figure>
+
+                    <!-- 作品 5 -->
+                    <figure class="photo-item" role="listitem">
+                        <div class="photo-wrapper">
+                            <img src="assets\cd654e885fb82505275db1c647644406.jpg" 
+                                 alt="冰雪玫瑰：由冰雪构成的白色玫瑰，在黑暗背景中闪耀着晶莹的光芒" 
+                                 loading="lazy"
+                                 decoding="async"
+                                 class="photo-img">
+                            <div class="photo-overlay" aria-hidden="true">
+                                <div class="photo-info">
+                                    <h3 class="photo-title">冰雪玫瑰</h3>
+                                    <p class="photo-category">创意摄影</p>
+                                </div>
+                            </div>
+                        </div>
+                    </figure>
+
+                    <!-- 作品 6 -->
+                    <figure class="photo-item" role="listitem">
+                        <div class="photo-wrapper">
+                            <img src="assets\54d9714f5d4b232123c7f78bfaa8c2eb.jpg" 
+                                 alt="气球郁金香：粉色和亮绿色气球制作的郁金香花朵造型" 
+                                 loading="lazy"
+                                 decoding="async"
+                                 class="photo-img">
+                            <div class="photo-overlay" aria-hidden="true">
+                                <div class="photo-info">
+                                    <h3 class="photo-title">气球花艺</h3>
+                                    <p class="photo-category">创意静物</p>
+                                </div>
+                            </div>
+                        </div>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI 思考模块 -->
+        <section id="writing" class="section writing-section" aria-labelledby="writing-title">
+            <div class="section-container">
+                <header class="section-header">
+                    <span class="section-tag ai-accent-text">AI INSIGHTS</span>
+                    <h2 id="writing-title" class="section-title">2026年对 AI 的思考</h2>
+                    <p class="section-desc">在人机共生的时代，重新审视创作、智能与人类的边界。</p>
+                </header>
+
+                <div class="articles-list" role="list" aria-label="文章列表">
+                    <!-- 思考 1 -->
+                    <article class="article-card" role="listitem">
+                        <a href="article-photography-thoughts.html" class="article-link" aria-label="阅读文章：作为“数字镜像”的 AI">
+                            <div class="article-content">
+                                <h3 class="article-title">作为“数字镜像”的 AI</h3>
+                                <p class="article-excerpt">AI 不再只是工具，而是人类思维的延伸。它是我们偏见的放大器，也是我们创造力的催化剂。</p>
+                            </div>
+                            <div class="article-arrow" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </div>
+                        </a>
+                    </article>
+
+                    <!-- 思考 2 -->
+                    <article class="article-card" role="listitem">
+                        <a href="article-travel-encounters.html" class="article-link" aria-label="阅读文章：提示词背后的灵魂">
+                            <div class="article-content">
+                                <h3 class="article-title">提示词背后的灵魂</h3>
+                                <p class="article-excerpt">当生成变得廉价，独特的审美与深刻的体验成为创作中最稀缺的货币。AI 负责效率，人类负责意义。</p>
+                            </div>
+                            <div class="article-arrow" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </div>
+                        </a>
+                    </article>
+
+                    <!-- 思考 3 -->
+                    <article class="article-card" role="listitem">
+                        <a href="article-city-another-side.html" class="article-link" aria-label="阅读文章：从“辅助”到“协作”">
+                            <div class="article-content">
+                                <h3 class="article-title">从“辅助”到“协作”</h3>
+                                <p class="article-excerpt">展望 2026 年，AI 正在从单纯的效率工具演变为创意合伙人。我们该如何驾驭这场人机思维的共振？</p>
+                            </div>
+                            <div class="article-arrow" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 简历模块 -->
+        <section id="resume" class="section resume-section" aria-labelledby="resume-title">
+            <div class="section-container">
+                <header class="section-header">
+                    <span class="section-tag">RESUME</span>
+                    <h2 id="resume-title" class="section-title">个人简历</h2>
+                    <p class="section-desc">了解更多关于我的经历与技能</p>
+                </header>
+
+                <div class="resume-content">
+                    <div class="resume-intro">
+                        <div class="resume-avatar">
+                            <div class="avatar-placeholder" aria-hidden="true">
+                                <img src="assets/51f8051a1ebf6647770d34d62081577a.jpg" alt="王义" class="resume-avatar-img">
+                            </div>
+                        </div>
+                        <div class="resume-brief">
+                            <h3 class="resume-name">王义</h3>
+                            <p class="resume-role">AI训练师/ 健身爱好者/ </p>
+                            <p class="resume-bio">热爱用镜头和文字记录生活，追求简约而有深度的创作风格。相信每一次创作都是与世界的深度对话。</p>
+                        </div>
+                    </div>
+
+                    <div class="resume-download">
+                        <a href="assets/resume.pdf" class="btn btn-contact" download aria-label="下载PDF简历">
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                            </svg>
+                            <span>下载简历 PDF</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-content">
+                <p class="footer-copyright">&copy; 2026 Portfolio. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://xhslink.com/m/2nEiH8CNh4v" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="访问我的小红书主页">
+                        <img src="assets/ed35834fb3f786fc699d92ad95c632e5.jpg" alt="小红书" class="social-icon">
+                    </a>
+                    <a href="https://github.com/SZDYSQ-WY/dysq" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="访问我的 GitHub 主页">
+                        <svg class="social-icon github-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

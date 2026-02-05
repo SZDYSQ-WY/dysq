@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 思考板块预览 - 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+            --ai-accent: #6C5CE7;
+            --ai-accent-rgb: 108, 92, 231;
+        }
+
+        .preview-container {
+            padding: 80px 0;
+            background-color: var(--color-bg-primary);
+        }
+
+        /* AI Section Specific Styles */
+        .ai-section {
+            background: linear-gradient(180deg, var(--color-bg-primary) 0%, var(--color-bg-secondary) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ai-section::after {
+            content: '';
+            position: absolute;
+            top: -10%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(var(--ai-accent-rgb), 0.05) 0%, transparent 70%);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .ai-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-xl);
+            position: relative;
+            z-index: 1;
+        }
+
+        .ai-card {
+            background: var(--color-bg-primary);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-xl);
+            padding: var(--space-xl);
+            transition: all var(--transition-base);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ai-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--ai-accent);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .ai-card-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(var(--ai-accent-rgb), 0.1);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--ai-accent);
+            margin-bottom: var(--space-lg);
+        }
+
+        .ai-card-tag {
+            font-size: 0.75rem;
+            color: var(--ai-accent);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: var(--space-xs);
+            display: block;
+        }
+
+        .ai-card-title {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            margin-bottom: var(--space-sm);
+            color: var(--color-text-primary);
+        }
+
+        .ai-card-excerpt {
+            font-size: 0.9375rem;
+            color: var(--color-text-secondary);
+            line-height: 1.6;
+        }
+
+        .ai-card-link {
+            margin-top: var(--space-lg);
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-xs);
+            color: var(--color-text-primary);
+            font-weight: 500;
+            font-size: 0.875rem;
+            text-decoration: none;
+            transition: gap 0.3s ease;
+        }
+
+        .ai-card:hover .ai-card-link {
+            gap: var(--space-sm);
+            color: var(--ai-accent);
+        }
+
+        .preview-label {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--ai-accent);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(var(--ai-accent-rgb), 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="preview-label">新版 AI 思考板块效果预览</div>
+
+    <div class="preview-container">
+        <!-- AI 思考模块 -->
+        <section class="section ai-section">
+            <div class="section-container">
+                <header class="section-header">
+                    <span class="section-tag" style="color: var(--ai-accent);">AI INSIGHTS</span>
+                    <h2 class="section-title">2026年对 AI 的思考</h2>
+                    <p class="section-desc">在人机共生的时代，重新审视创作、智能与人类的边界。</p>
+                </header>
+
+                <div class="ai-grid">
+                    <!-- 思考 1 -->
+                    <div class="ai-card">
+                        <div class="ai-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2a10 10 0 1 0 10 10H12V2z"/>
+                                <path d="M12 12L2.5 4.5"/>
+                                <path d="M12 12l9.5 7.5"/>
+                            </svg>
+                        </div>
+                        <span class="ai-card-tag">智能伦理</span>
+                        <h3 class="ai-card-title">作为"数字镜像"的 AI</h3>
+                        <p class="ai-card-excerpt">AI 不再只是工具，而是人类思维的延伸。它是我们偏见的放大器，也是我们创造力的催化剂。</p>
+                        <a href="#" class="ai-card-link">
+                            阅读全文
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- 思考 2 -->
+                    <div class="ai-card">
+                        <div class="ai-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                            </svg>
+                        </div>
+                        <span class="ai-card-tag">创作本质</span>
+                        <h3 class="ai-card-title">提示词背后的灵魂</h3>
+                        <p class="ai-card-excerpt">当生成变得廉价，独特的审美与深刻的体验成为创作中最稀缺的货币。AI 负责效率，人类负责意义。</p>
+                        <a href="#" class="ai-card-link">
+                            阅读全文
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- 思考 3 -->
+                    <div class="ai-card">
+                        <div class="ai-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 16v-4M12 8h.01"/>
+                            </svg>
+                        </div>
+                        <span class="ai-card-tag">未来展望</span>
+                        <h3 class="ai-card-title">从"辅助"到"协作"</h3>
+                        <p class="ai-card-excerpt">展望 2026 年以后的世界，AI 将深度嵌入我们的感官。我们该如何保持独立思考的能力？</p>
+                        <a href="#" class="ai-card-link">
+                            阅读全文
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
